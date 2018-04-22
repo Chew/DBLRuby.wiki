@@ -23,12 +23,12 @@ bot = Discordrb::Commands::CommandBot.new token: CONFIG['token'], client_id: CON
 
 # Listen to server joins
 bot.server_create do |event|
-  DBL.updateservercount(event.bot.servers.count)
+  DBL.stats.updateservercount(event.bot.servers.count)
 end
 
 # Listen to server deletes/leaves
 bot.server_delete do |event|
-  DBL.updateservercount(event.bot.servers.count)
+  DBL.stats.updateservercount(event.bot.servers.count)
 end
 
 # Run
