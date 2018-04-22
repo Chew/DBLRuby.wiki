@@ -1,6 +1,10 @@
 So, you want to easily update the bot's server count? Look no further!
 
-Take this, a properly instantiated bot program and DBL
+The method #stats.updateservercount will easily update your bot's server count!
+
+## Example
+
+Take this, a properly instantiated bot program and DBL.
 
 ```ruby
 # Load ruby gems
@@ -10,7 +14,6 @@ require 'yaml'
 
 # Load config from file
 CONFIG = YAML.load_file('config.yaml')
-puts 'Config loaded from file'
 
 # Instantiate DBL
 DBL = DBLRuby.new(CONFIG['dbotsorg'], CONFIG['client_id'])
