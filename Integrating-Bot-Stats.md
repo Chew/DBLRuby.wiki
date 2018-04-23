@@ -10,14 +10,17 @@ Examples:
 
 ```ruby
 boat.server
-=> 298```
+=> 298
+```
 
 ```ruby
 boat.votes
-=> 39```
+=> 39
+```
 
 ```ruby
 boat.certified?
-=> false```
+=> false
+```
 
 And more!
