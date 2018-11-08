@@ -14,12 +14,12 @@ user.username
 ```
 
 ```ruby
-boat.bio
+user.bio
 => "me me bot boy"
 ```
 
 ```ruby
-boat.mod?
+user.mod?
 => false
 ```
 
