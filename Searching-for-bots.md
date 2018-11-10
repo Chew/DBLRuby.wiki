@@ -18,7 +18,8 @@ There are 5 arguments.
 offset [Integer] Amount of bots to skip
 search [String] A search string in the format of field: value field2: value2
 sort [String] The field to sort by. Prefix with - to reverse the order
-fields [String] A comma separated list of fields to show.```
+fields [String] A comma separated list of fields to show.
+```
 
 So, if you want to search for an HQ Trivia bot, you would type: `DBL.search(search: 'HQ Trivia')`
 
