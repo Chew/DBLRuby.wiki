@@ -4,7 +4,7 @@ To instantiate a bot stat variable, run the following (assuming DBL has also bee
 boat = DBL.bot(bot_id)
 ```
 
-Now, you can run the [various Bot info methods](http://www.rubydoc.info/github/Chewsterchew/DBLRuby/master/DBLRuby/Bot) to get more stats.
+Now, you can run the [various Bot info methods](https://rubydocs.chew.pro/docs/dblruby/DBLRuby/Bot) to get more stats.
 
 Examples:
 
